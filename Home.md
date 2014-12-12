@@ -1,1 +1,1 @@
-# Welcome to the uek-latex-thesis-class wiki!
+# Welcome to the uekthesis class wiki!
