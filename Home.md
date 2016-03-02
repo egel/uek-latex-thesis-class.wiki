@@ -1,5 +1,6 @@
 # Welcome to the uekthesis class wiki!
 
-We bring to you a simple but powerfull LaTeX thesis class.
+We bring to you, simple in use and powerful with results - UEK LaTeX thesis class.
 
-It implements basic [The Editorial Recommendations](https://github.com/egel/uek-latex-thesis-class/wiki/The-Editorial-Recommendations)
+It already implements some core requirement set by Cracow University of Economy: 
+ - [The Editorial Recommendations](https://github.com/egel/uek-latex-thesis-class/wiki/The-Editorial-Recommendations)
