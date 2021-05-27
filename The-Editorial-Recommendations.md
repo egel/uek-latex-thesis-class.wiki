@@ -1,6 +1,6 @@
-> Below recommendations comes from [here](http://nowa.uek.krakow.pl/files/common/wydzial-ekonomii/wydzial-ekonomii-ogolem/wymogi%20dot.%20prac.doc), see it if need further information in Polish.
+> Below recommendations comes from [here](http://archiwumuek.uek.krakow.pl/pl/uczelnia/wydzialy/wydzial-finansow-i-prawa/sprawy-studenckie/wymogi-dotyczace-pisania-pracy-dyplomowej.html), see it if need further information in Polish.
 
-**Remember, it's just an guidelines, the real implementation it depends on your preferences and supervisor advises.**
+**Remember, it's just guidelines, the real implementation depends on your preferences and supervisor's advice.**
 
 The manuscript Bachelor's or Master's thesis should meet the following requirements:
   
